@@ -1,0 +1,19 @@
+# The right choice of the BIOS version
+
+## Performance limitations introduced by updated BIOS
+From the release of this model to the latest version of BIOS (JYCN50WW, which has been removed from the official website), Lenovo has been sparing no effort to do two things:
+- Increasing the amount of bugs in the ACPI table
+- Reducing the power limit of the laptop to cut down the return rate
+
+Among them, reducing the power limit of the laptop is particularly contemptible, cases are:
+- Starting from version JYCN37WW, the performance mode can not be applied when the laptop is charging with the legion 135W PD charger, which makes the advertising Lenovo made on it a joke.
+- Starting from JYCN49WW, the CPU power limit of the laptop is unbelievably strict when the AC adapter is not connected: the CPU frequency would be limited to 800MHz max. This kind of limiting is so ridiculous that it can hardly be explained by intention to enhance the battery life.
+
+
+
+## Recommended BIOS version
+
+JYCN34WW is recommended with it's characteristics being:
+- When AC adapter is plugged in the power limits are: 90W PL1 and 140W PL2 under performance mode, 60W PL1 and 70W PL2 under balanced mode, 25W PL1 and 45W PL2(with short duration) under quiet mode.
+
+(TRANSLATIONS WIP)
