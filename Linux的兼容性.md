@@ -31,3 +31,10 @@
 - dynamic boost在530及更高版本的驱动中都可以正常开启，具体方法可以参见[英伟达给出的方法](https://download.nvidia.com/XFree86/Linux-x86_64/515.43.04/README/dynamicboost.html). 此时独立显卡功耗最多可以达到100W.
 - `nvidia-smi`无法直接对此机器中的独立显卡的功耗限制进行设置
 - 在Linux下战争雷霆的帧率表现不及Windows
+
+### 无线网络和蓝牙
+- 该笔记本上搭载了一个intel AX211网卡，应当可以直接被任何比较新版本的内核支持，工作正常.
+
+### USB设备
+- Linux正常加载后所有USB设备工作正常
+- 但由于该机器的BIOS中存在bug,`grub`可能会卡死，参见[bios的变化与选择](https://github.com/xuwd1/lenovo-legion-slim7i-gen7-knowledges/wiki/bios%E7%9A%84%E5%8F%98%E5%8C%96%E4%B8%8E%E9%80%89%E6%8B%A9)中的描述
