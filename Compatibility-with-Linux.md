@@ -31,14 +31,14 @@ The possible solution may be creating a `qemu` Windows guest, passingthrough the
 - Version 535 `nvidia` driver works perfectly with no above problems.
 - Dynamic boost with `nvidia` driver higher than 530 works properly. For how to enable it check [nvidia's docs](https://download.nvidia.com/XFree86/Linux-x86_64/515.43.04/README/dynamicboost.html). With dynamic boost enabled the GPU could reach a maximum power draw of 100 watts.
 - `nvidia-smi` could not set power limit to the dGPU.
-- Warthunder has a lower frame rate on Linux compared with Windows.
+- Warthunder has a lower frame rate on Linux compared to Windows.
 
 ### Wi-Fi and bluetooth
-- The laptop is equipped with an intel AX211 module. Both the Wi-Fi and bluetooth works.
+- The laptop is equipped with an intel AX211 wireless module. Both the Wi-Fi and bluetooth works.
 
 ### USB devices
 - All USB devices are good after Linux is booted.
-- However due to the bugs of the UEFI BIOS, `grub` might stuck. Check descriptions in [The right choice of BIOS version](https://github.com/xuwd1/lenovo-legion-slim7i-gen7-knowledges/wiki/bios%E7%9A%84%E5%8F%98%E5%8C%96%E4%B8%8E%E9%80%89%E6%8B%A9). (TRANSLATIONS WIP)
+- However due to the bugs of the UEFI BIOS, `grub` might get stuck. Check descriptions in [The right choice of BIOS version](https://github.com/xuwd1/lenovo-legion-slim7i-gen7-knowledges/wiki/bios%E7%9A%84%E5%8F%98%E5%8C%96%E4%B8%8E%E9%80%89%E6%8B%A9). (TRANSLATIONS WIP)
 
 ### Battery
 - Battery related ACPI tables works, battery level and charge rate can be read with no problem.
