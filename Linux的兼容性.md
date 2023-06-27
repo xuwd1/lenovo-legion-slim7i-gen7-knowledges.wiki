@@ -37,4 +37,14 @@
 
 ### USB设备
 - Linux正常加载后所有USB设备工作正常
-- 但由于该机器的BIOS中存在bug,`grub`可能会卡死，参见[bios的变化与选择](https://github.com/xuwd1/lenovo-legion-slim7i-gen7-knowledges/wiki/bios%E7%9A%84%E5%8F%98%E5%8C%96%E4%B8%8E%E9%80%89%E6%8B%A9)中的描述
+- 但由于该机器的BIOS中存在bug，`grub`可能会卡死，参见[bios的变化与选择](https://github.com/xuwd1/lenovo-legion-slim7i-gen7-knowledges/wiki/bios%E7%9A%84%E5%8F%98%E5%8C%96%E4%B8%8E%E9%80%89%E6%8B%A9)中的描述
+
+### 电池
+- 电池信息相关的ACPI实现没有问题，电量和充放电率都可以正常显示
+
+### 性能模式
+- 在Linux下通过`Fn+Q`组合键可以在野兽,均衡,安静模式间直接切换(大好评)
+- 通过[LenovoLegionLinux](https://github.com/johnfanv2/LenovoLegionLinux)可以切换到自定义模式，但是当前[LenovoLegionLinux](https://github.com/johnfanv2/LenovoLegionLinux)的实现不支持对绝大多数自定义选项进行正常的设置. 参见[关于Legion Zone的一些信息](https://github.com/xuwd1/lenovo-legion-slim7i-gen7-knowledges/wiki/%E5%85%B3%E4%BA%8ELegion-Zone%E7%9A%84%E4%B8%80%E4%BA%9B%E4%BF%A1%E6%81%AF).
+
+### 接口
+- 包括机器上的雷电和USB type-C接口，所有接口工作正常
