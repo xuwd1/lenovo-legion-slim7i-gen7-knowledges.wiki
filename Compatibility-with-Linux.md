@@ -38,7 +38,7 @@ The possible solution may be creating a `qemu` Windows guest, passingthrough the
 
 ### USB devices
 - All USB devices are good after Linux is booted.
-- However due to the bugs of the UEFI BIOS, `grub` might get stuck. Check descriptions in [The right choice of BIOS version](https://github.com/xuwd1/lenovo-legion-slim7i-gen7-knowledges/wiki/bios%E7%9A%84%E5%8F%98%E5%8C%96%E4%B8%8E%E9%80%89%E6%8B%A9). (TRANSLATIONS WIP)
+- However due to the bugs of the UEFI BIOS, `grub` might get stuck. Check descriptions in [The right choice of BIOS version](https://github.com/xuwd1/lenovo-legion-slim7i-gen7-knowledges/wiki/The-right-choice-of-the-BIOS-version). (TRANSLATIONS WIP)
 
 ### Battery
 - Battery related ACPI tables works, battery level and charge rate can be read with no problem.
