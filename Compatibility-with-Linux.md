@@ -33,8 +33,8 @@ The possible solution may be creating a `qemu` Windows guest, passingthrough the
 - `nvidia-smi` could not set power limit to the dGPU.
 - Warthunder has a lower frame rate on Linux compared with Windows.
 
-### 无线网络和蓝牙
-- 该笔记本上搭载了一个intel AX211网卡，应当可以直接被任何比较新版本的内核支持，工作正常.
+### Wi-Fi and bluetooth
+- The laptop is equipped with an intel AX211 module. Both the Wi-Fi and bluetooth works.
 
 ### USB devices
 - All USB devices are good after Linux is booted.
