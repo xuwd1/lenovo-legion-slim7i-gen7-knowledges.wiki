@@ -11,9 +11,8 @@
 1. The speakers cannot make any sound.
 2. Headphone makes no other sound than annoying buzzing.
 
-It's worth noting that the HDAudio controller (8086:51c8) on the PCI bus can be recognized properly and be taken over by the `sof-audio-pci-intel-tgl` driver. The reason of the above issues might be that the actual audio decoder is not recognized, or the decoder is not supported by the `sof-audio-pci-intel-tgl` driver.
-
-The possible solution may be creating a `qemu` Windows guest, passingthrough the HDA controller to it and snooping the transactions on the PCI bus to grab the needed settings to the codec.
+It's worth noting that the HDAudio controller (8086:51c8) on the PCI bus can be recognized properly and be taken over by the `sof-audio-pci-intel-tgl` driver. 
+It is almost confirmed that the problem is due to the amplifier IC Cirrus CS3551(CS35L41) being not properly set by the driver. Further, the reason of that being that Lenovo did not implement the _DSM method inside the ACPI table. 
 
 - Audio over HDMI and DP works.
 - Microphone works.
