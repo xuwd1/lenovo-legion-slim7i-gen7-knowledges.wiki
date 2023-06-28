@@ -7,12 +7,16 @@
 - Kernel with version higher than 6.3.8 is recommended. Check [Display](#Display) section for details.
 
 ### Audio
-- Until kernel version 6.3.8, neither the speaker nor the headphone jack of the laptop works:
+- Until kernel version 6.3.9:
 1. The speakers cannot make any sound.
-2. Headphone makes no other sound than annoying buzzing.
 
 It's worth noting that the HDAudio controller (8086:51c8) on the PCI bus can be recognized properly and be taken over by the `sof-audio-pci-intel-tgl` driver. 
 It is almost confirmed that the problem is due to the amplifier IC Cirrus CS3551(CS35L41) being not properly set by the driver. Further, the reason of that being that Lenovo did not implement the _DSM method inside the ACPI table. 
+
+2. Headphone works
+
+This is the indication that the codec is functioning.
+
 
 - Audio over HDMI and DP works.
 - Microphone works.
