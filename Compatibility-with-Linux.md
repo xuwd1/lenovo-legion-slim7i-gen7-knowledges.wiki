@@ -33,6 +33,7 @@
 - Version 535 `nvidia` driver works perfectly with no above problems.
 - Dynamic boost with `nvidia` driver higher than 530 works properly. For how to enable it check [nvidia's docs](https://download.nvidia.com/XFree86/Linux-x86_64/515.43.04/README/dynamicboost.html). With dynamic boost enabled the GPU could reach a maximum power draw of 100 watts.
 - `nvidia-smi` could not set power limit to the dGPU.
+- Obviously this laptop comes with the 'advanced optimus' functionality, which in theory could do a hot internal display source switch. But sadly I haven't figured it out how this can be utilized under Linux.
 - Warthunder has a lower frame rate on Linux compared to Windows.
 
 ### Wi-Fi and bluetooth
