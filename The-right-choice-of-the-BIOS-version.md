@@ -24,7 +24,7 @@ JYCN34WW is recommended with it's characteristics being:
 
 - The BIOS has some problem handling USB HID devices in that when connected with external keyboards/mice, grub might freeze. When this happens all external keyboards/mice need to be removed in order to fix it. It is known that the later version of BIOS did not fix this problem.
 
-Note that Lenovo has already removed the download links for most of the earlier versions of the BIOS. You could download them from [this link](https://gist.github.com/A1exMinatoooo/f92469abce6ac2016b3809306cceb189)
+Note that Lenovo has already removed the download links for most of the earlier versions of the BIOS. You could download them from [this link](https://gist.github.com/A1exMinatoooo/f92469abce6ac2016b3809306cceb189) (I am not particularly sure if these BIOS images can be used for international versions of the laptop so do with your own risk)
 
 
 ## Before updating/downgrading your BIOS
