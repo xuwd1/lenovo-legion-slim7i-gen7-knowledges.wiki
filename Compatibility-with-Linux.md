@@ -10,12 +10,11 @@
 - Until kernel version 6.3.9:
 1. The speakers cannot make any sound.
 
-It's worth noting that the HDAudio controller (8086:51c8) on the PCI bus can be recognized properly and be taken over by the `sof-audio-pci-intel-tgl` driver. 
-It is almost confirmed that the problem is due to the amplifier IC Cirrus CS3551(CS35L41) being not properly set by the driver. Further, the reason of that being that Lenovo did not implement the _DSM method inside the ACPI table. 
+  This problem has been solved. See [the wiki page on this](https://github.com/xuwd1/lenovo-legion-slim7i-gen7-knowledges/wiki/How-to-solve-the-speaker-problem).
 
 2. Headphone works
 
-This is the indication that the codec is functioning.
+  This is the indication that the codec is functioning.
 
 
 - Audio over HDMI and DP works.
@@ -53,3 +52,7 @@ This is the indication that the codec is functioning.
 
 ### Ports
 - All ports including the lightning port and the USB type-C port works well.
+
+### Fingerprint reader
+- The laptop has a fingerprint reader from FPC, whose USB ID being `10a5:9800`
+- The fingerprint reader cannot work out of box, however FPC and Lenovo have released a Linux driver for it. The driver is meant to be used with `libfprint` and a friend of mine is working on an AUR repackage of it.
