@@ -19,7 +19,7 @@ We do some quick review on this problem first:
 #### 3. Why the amps fail to work on Slim 7i gen7
 - It is because none of the above would work properly. LOL.
 - In the current kernel, the `serial-multi-instantiate` driver always assume the cs35l41 has its interrupt pin connected to PCH GPIO as this really is a common case. However Lenovo engineers thought that it would be fantastic if the interrupt pin were connected to the APIC, so the i2c device instantiation would just fail, being unable to acquire IRQ resource.
-- So quite naturally the `cs35l41_hda` driver would never do probing without the `serial-multi-instantiate` driver asking it to do so. However even if the `serial-multi-instantiate` driver is patched to work the `cs35l41_hda` driver would still fail since Lenovo did not provide the CSC3551 _DSD method in the ACPI table.
+- So quite naturally the `cs35l41_hda` driver would never do probing without the `serial-multi-instantiate` driver asking it to do so. However even if the `serial-multi-instantiate` driver were patched to work the `cs35l41_hda` driver would still fail since Lenovo did not provide the CSC3551 _DSD method in the ACPI table.
 - At last even after patching for the above two problems, the `hda` driver would never run the playback hook for loading firmware since there is no corresponding quirk entry in the `patch_realtek.c` file.
 
 ### How to solve the problem
