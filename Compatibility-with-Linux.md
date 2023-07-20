@@ -37,7 +37,7 @@ This is the indication that the codec is functioning.
 - Warthunder has a lower frame rate on Linux compared to Windows.
 
 ### Wi-Fi and bluetooth
-- The laptop is equipped with an intel AX211 wireless module. Both the Wi-Fi and bluetooth works.
+- The laptop is equipped with an intel AX211 wireless module. Both the Wi-Fi and bluetooth work.
 
 ### USB devices
 - All USB devices are good after Linux is booted.
