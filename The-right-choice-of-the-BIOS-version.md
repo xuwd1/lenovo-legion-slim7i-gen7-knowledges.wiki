@@ -25,3 +25,12 @@ JYCN34WW is recommended with it's characteristics being:
 - The BIOS has some problem handling USB HID devices in that when connected with external keyboards/mice, grub might freeze. When this happens all external keyboards/mice need to be removed in order to fix it. It is known that the later version of BIOS did not fix this problem.
 
 Note that Lenovo has already removed the download links for most of the earlier versions of the BIOS. You could download them from [this link](https://gist.github.com/A1exMinatoooo/f92469abce6ac2016b3809306cceb189)
+
+
+## Before updating/downgrading your BIOS
+
+- Please note that downgrading(aka backflashing) the BIOS is only possible when the 'BIOS backflash' option is turned on in the BIOS settings.
+- Please note that downgrading the BIOS would reset the tpm device. And this could (with high chance) cause you trouble logging into Windows.
+- Please make sure that the bitlocker encryption is disabled in Windows before downgrading.
+- Please reset all the BIOS settings before downgrading to avoid your laptop getting bricked.
+- Please turn the performance mode to balanced before doing any BIOS updating/downgrading! THIS IS VERY CRUCIAL SINCE IT IS KNOWN THAT WITHOUT DOING THIS IT IS VERY LIKELY TO BRICK YOUR LAPTOP!
