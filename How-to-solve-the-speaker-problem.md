@@ -1,6 +1,6 @@
 # How to solve the speaker problem
 
-### The problem that speaker cannot make any sound on Slim 7i IAH7 has been solved. 
+### The problem that the speakers being unable to make any sound on Slim 7i IAH7 has been solved. 
 
 We do some quick review on this problem first:
 
