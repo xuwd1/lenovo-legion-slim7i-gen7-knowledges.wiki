@@ -1,4 +1,4 @@
-# Recommended gaming setting on Windows
+# Recommended gaming settings on Windows
 
 With JYCN34WW BIOS, to maximize the gaming performance on Windows, a recommended setting is as below:
 
