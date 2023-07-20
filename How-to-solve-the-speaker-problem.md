@@ -1,6 +1,8 @@
 # How to solve the speaker problem
 
-### The problem that speaker cannot make any sound on Slim 7i IAH7 has been solved. We do some quick review on this problem first:
+### The problem that speaker cannot make any sound on Slim 7i IAH7 has been solved. 
+
+We do some quick review on this problem first:
 
 #### 1. The laptop has two cs35l41 amplifiers from Cirrus Logics (this dual cs35l41 config is called CSC3551) that drive the speaker:
 - Each cs35l41 is connected to PCH I2C_3 controller via I2C bus. On alderlake the I2C controllers are integrated into the PCH and is handled by the `intel_lpss_pci` driver. The two amplifiers have I2C address `0x40` and `0x41` respectively.
