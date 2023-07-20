@@ -10,11 +10,11 @@
 - Until kernel version 6.3.9:
 1. The speakers cannot make any sound.
 
-  This problem has been solved. See [the wiki page on this](https://github.com/xuwd1/lenovo-legion-slim7i-gen7-knowledges/wiki/How-to-solve-the-speaker-problem).
+    This problem has been solved. See [the wiki page on this](https://github.com/xuwd1/lenovo-legion-slim7i-gen7-knowledges/wiki/How-to-solve-the-speaker-problem).
 
 2. Headphone works
 
-  This is the indication that the codec is functioning.
+    This is the indication that the codec is functioning.
 
 
 - Audio over HDMI and DP works.
