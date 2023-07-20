@@ -7,7 +7,7 @@ The problem that speaker cannot make any sound on Slim 7i IAH7 has been solved. 
 - Each cs35l41 has three pins: (at least I guess so)
     - The first is the reset pin. Both of the two cs35l41s have their reset pin connected to PCH GPIO.
     - The second is the interrupt pin. Both of the two cs35l41s have it connected to APIC.
-    - The third is a GPIO whose function is usually assigned with `VSPK_SWITCH` in `cs35l41_hda` driver, and is sometimes also called `spkid`. I guess it is related to indexing/chip selecting.
+    - The third is a GPIO whose function is usually assigned `VSPK_SWITCH` in `cs35l41_hda` driver, and is sometimes also called `spkid`. I guess it is related to indexing/chip selecting.
 
 2. For the two amps to work below has to be done:
 - Each cs35l41 device has to be instantiated as i2c device first. (or some spi device. For example the SteamDeck has three cs35l41s that are connected via spi) This instantiation is handled by the `serial-multi-instantiate` driver in the kernel.
