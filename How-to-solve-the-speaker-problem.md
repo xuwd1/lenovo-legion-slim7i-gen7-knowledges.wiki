@@ -274,3 +274,6 @@ index ce5faa620517..d957458dd4e6 100644
 ```
 
 ### Some other things to notice
+After applying the patches you should have your laptop speakers working. Few things to notice:
+1. As the patches shows, these patches could also be used for Legion Slim 7 16ARHA7 and Legion 7i 16IAX7.
+2. You might find that the speakers are somehow quiet (that is, the volume is quite low). This is because that the cs35l41 amp actually has two boosting modes, namely internal mode and external mode. The patches above only uses external mode, which in fact means that the audio signal is not boosted, thus giving rise to the problem. The internal boosting mode is tricky that it also requires a series of configs to work, while Cirrus people stated that an incorrect internal boost config has greater than 0 probability to permanently damage the speaker, and getting a correct internal boosting config is out of my ability.
