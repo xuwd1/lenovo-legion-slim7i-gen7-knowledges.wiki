@@ -1,6 +1,6 @@
 # The right choice of the BIOS version
 
-## Performance limitations introduced by updated BIOS
+## Performance limits introduced by the newer versions of BIOS
 From the release of this model to the latest version of BIOS (JYCN50WW, which has been removed from the official website), Lenovo has been sparing no effort to do two things:
 - Increasing the amount of bugs in the ACPI table
 - Reducing the power limit of the laptop to cut down the return rate
