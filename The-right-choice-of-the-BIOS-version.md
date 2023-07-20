@@ -33,4 +33,4 @@ Note that Lenovo has already removed the download links for most of the earlier 
 - Please note that downgrading the BIOS would reset the tpm device. And this could (with high chance) cause you trouble logging into Windows.
 - Please make sure that the bitlocker encryption is disabled in Windows before downgrading.
 - Please reset all the BIOS settings before downgrading to avoid your laptop getting bricked.
-- Please turn the performance mode to balanced before doing any BIOS updating/downgrading! THIS IS VERY CRUCIAL SINCE IT IS KNOWN THAT WITHOUT DOING THIS IT IS VERY LIKELY TO BRICK YOUR LAPTOP!
+- Please turn the performance mode to balanced before doing any BIOS updating/downgrading! THIS IS VERY CRUCIAL SINCE IT IS KNOWN THAT UPDATING/DOWNGRADING THE BIOS UNDER CUSTOM MODE IS VERY VERY VERY LIKELY TO BRICK YOUR LAPTOP!
