@@ -16,4 +16,12 @@ Among them, reducing the power limit of the laptop is particularly contemptible,
 JYCN34WW is recommended with it's characteristics being:
 - When AC adapter is plugged in the power limits are: 90W PL1 and 140W PL2 under performance mode, 60W PL1 and 70W PL2 under balanced mode, 25W PL1 and 45W PL2(with short duration) under quiet mode.
 
-(TRANSLATIONS WIP)
+- Without AC adapter plugged in the performance mode is disabled and the power limits are: 25W PL1 and 45W PL2(with short duration) under balanced mode, 25W PL1 and 45W PL2(with short duration) under quiet mode.
+
+- The total power draw is limited at 160W with no known way to override.
+
+- This version of the BIOS did not implement the cross-loading power limit adjusting. However a total power draw of 160W (100W GPU plus 60W CPU) is quite satisfying already.
+
+- The BIOS has some problem handling USB HID devices in that when connected with external keyboards/mice, grub might freeze. When this happens all external keyboards/mice need to be removed in order to fix it. It is known that the later version of BIOS did not fix this problem.
+
+Note that Lenovo has already removed the download links for most of the earlier versions of the BIOS. You could download them from [this link](https://gist.github.com/A1exMinatoooo/f92469abce6ac2016b3809306cceb189)
