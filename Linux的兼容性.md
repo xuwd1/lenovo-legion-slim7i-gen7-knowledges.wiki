@@ -13,11 +13,11 @@
 - 到6.4.2版本的内核为止：
 1. 机器的内置扬声器无法发出任何声音
 
-已经解决，具体请参见[对应页面](https://github.com/xuwd1/lenovo-legion-slim7i-gen7-knowledges/wiki/%E8%A7%A3%E5%86%B3%E6%97%A0%E5%A4%96%E6%94%BE%E5%A3%B0%E9%9F%B3%E7%9A%84%E9%97%AE%E9%A2%98)
+   已经解决，具体请参见[对应页面](https://github.com/xuwd1/lenovo-legion-slim7i-gen7-knowledges/wiki/%E8%A7%A3%E5%86%B3%E6%97%A0%E5%A4%96%E6%94%BE%E5%A3%B0%E9%9F%B3%E7%9A%84%E9%97%AE%E9%A2%98)
 
 2. 当机器冷启动时，耳机正常
 
-这表明ALC287的工作是正常的
+   这表明ALC287的工作是正常的
 
 
 - HDMI和DP接口上的音频是正常的. 
