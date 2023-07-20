@@ -41,7 +41,7 @@ This is the indication that the codec is functioning.
 
 ### USB devices
 - All USB devices are good after Linux is booted.
-- However due to the bugs of the UEFI BIOS, `grub` might get stuck. Check descriptions in [The right choice of BIOS version](https://github.com/xuwd1/lenovo-legion-slim7i-gen7-knowledges/wiki/The-right-choice-of-the-BIOS-version). (TRANSLATIONS WIP)
+- However due to the bugs of the UEFI BIOS, `grub` might freeze. Check descriptions in [The right choice of BIOS version](https://github.com/xuwd1/lenovo-legion-slim7i-gen7-knowledges/wiki/The-right-choice-of-the-BIOS-version). (TRANSLATIONS WIP)
 
 ### Battery
 - Battery related ACPI tables works, battery level and charge rate can be read with no problem.
