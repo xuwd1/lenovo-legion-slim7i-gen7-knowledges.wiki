@@ -56,4 +56,4 @@
 
 ### 指纹读取器
 - 该机型搭载了一个FPC公司的指纹读取器，USB ID为`10a5:9800`
-- 当前该机型的指纹读取器无法做到开箱即用，但目前FPC公司已经在网络上发布了该读取器的Linux驱动，其需要搭配`libfprint`使用，一位朋友正在制作该驱动的aur软件包.
+- 当前该机型的指纹读取器无法做到开箱即用，但经过配置后可完美使用，请参见[指纹设备的配置](https://github.com/xuwd1/lenovo-legion-slim7i-gen7-knowledges/wiki/%E6%8C%87%E7%BA%B9%E8%AE%BE%E5%A4%87%E7%9A%84%E9%85%8D%E7%BD%AE)
